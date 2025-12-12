@@ -1,0 +1,12 @@
+@import url("./lg.css");
+@import url("./md.css") screen and (max-width: 991px);
+@import url("./sm.css") screen and (max-width: 576px);
+
+
+
+/* mobile-first approach */
+/*@import url("./sm.css");/*  /* p{font-size:30px} */   
+/*@import url("./md.css") screen and (min-width: 577px);/*  /* p{font-size:20px} */   
+/*@import url("./lg.css") screen and (min-width: 992px);/*  /* p{font-size:10px} */   
+
+

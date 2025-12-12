@@ -1,0 +1,52 @@
+.nav__menu__btn {
+  display: block;
+  cursor: pointer;
+  background-color: transparent;
+  border: none;
+}
+
+.nav__links {
+  visibility: hidden;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.nav-bar {
+  padding-top: 0;
+  padding-bottom: 0;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+.nav__menu__btn:hover + .nav__links,
+.nav__links:hover {
+  visibility: visible;
+  pointer-events: auto;
+  opacity: 1;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.nav-bar {
+  position: relative;
+}
+
+.nav__links {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: var(--bg-main);
+  flex-direction: column;
+  width: 100%;
+}
+
+.nav__menu {
+  flex-direction: column;
+}
+
+.nav__logo img,
+.nav__menu__btn img {
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
